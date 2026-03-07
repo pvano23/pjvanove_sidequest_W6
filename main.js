@@ -303,8 +303,7 @@ async function loadNextLevel() {
 // ------------------------------------------------------------
 
 function setup() {
-  // Disable p5play branding message
-  window.p5play.branding = false;
+
 
   // Create a tiny placeholder canvas immediately so p5 is happy,
   // then pause the loop until our async boot finishes.
